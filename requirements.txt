@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+sentence-transformers
+torch
+textstat
+openai>=1.0.0
